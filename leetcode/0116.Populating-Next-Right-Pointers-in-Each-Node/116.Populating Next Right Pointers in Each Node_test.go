@@ -104,6 +104,10 @@ func Test_Problem116(t *testing.T) {
 			para116{newQuestionNode()},
 			ans116{newResultNode()},
 		},
+		{
+			para116{nil},
+			ans116{nil},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 116------------------------\n")
@@ -112,6 +116,7 @@ func Test_Problem116(t *testing.T) {
 		_, p := q.ans116, q.para116
 		fmt.Printf("【input】:%v      ", p.one)
 		fmt.Printf("【output】:%v      \n", connect(p.one))
+		connect2(p.one)
 	}
 	fmt.Printf("\n\n\n")
 }

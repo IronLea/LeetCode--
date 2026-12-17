@@ -62,6 +62,11 @@ func Test_Problem373(t *testing.T) {
 			para373{[]int{0, 0, 0, 0, 0}, []int{-3, 22, 35, 56, 76}, 22},
 			ans373{[][]int{{0, -3}, {0, -3}, {0, -3}, {0, -3}, {0, -3}, {0, 22}, {0, 22}, {0, 22}, {0, 22}, {0, 22}, {0, 35}, {0, 35}, {0, 35}, {0, 35}, {0, 35}, {0, 56}, {0, 56}, {0, 56}, {0, 56}, {0, 56}, {0, 76}, {0, 76}}},
 		},
+
+		{
+			para373{[]int{}, []int{1, 2, 3}, 3},
+			ans373{[][]int{}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 373------------------------\n")
@@ -69,6 +74,7 @@ func Test_Problem373(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans373, q.para373
 		fmt.Printf("【input】:%v       【output】:%v\n", p, kSmallestPairs(p.nums1, p.nums2, p.k))
+		kSmallestPairs1(p.nums1, p.nums2, p.k)
 	}
 	fmt.Printf("\n\n\n")
 }

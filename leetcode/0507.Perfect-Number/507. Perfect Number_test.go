@@ -40,6 +40,11 @@ func Test_Problem507(t *testing.T) {
 			para507{500},
 			ans507{false},
 		},
+
+		{
+			para507{1},
+			ans507{false},
+		},
 		// 如需多个测试，可以复制上方元素。
 	}
 
@@ -48,6 +53,7 @@ func Test_Problem507(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans507, q.para507
 		fmt.Printf("【input】:%v       【output】:%v\n", p, checkPerfectNumber(p.num))
+		checkPerfectNumber_(p.num)
 	}
 	fmt.Printf("\n\n\n")
 }

@@ -30,6 +30,10 @@ func Test_Problem187(t *testing.T) {
 			para187{"AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT"},
 			ans187{[]string{"AAAAACCCCC", "CCCCCAAAAA"}},
 		},
+		{
+			para187{"AAAAA"},
+			ans187{[]string{}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 187------------------------\n")
@@ -37,6 +41,7 @@ func Test_Problem187(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans187, q.para187
 		fmt.Printf("【input】:%v       【output】:%v\n", p, findRepeatedDnaSequences(p.one))
+		findRepeatedDnaSequences1(p.one)
 	}
 	fmt.Printf("\n\n\n")
 }

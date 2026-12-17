@@ -64,6 +64,12 @@ func Test_Problem1073(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans1073, q.para1073
 		fmt.Printf("【input】:%v       【output】:%v\n", p, addNegabinary1(p.arr1, p.arr2))
+		addNegabinary(p.arr1, p.arr2)
+	}
+
+	// 覆盖 negabinaryToInt 空切片分支
+	if got := negabinaryToInt([]int{}); got != 0 {
+		t.Fatalf("negabinaryToInt([]) = %d, want 0", got)
 	}
 	fmt.Printf("\n\n\n")
 }

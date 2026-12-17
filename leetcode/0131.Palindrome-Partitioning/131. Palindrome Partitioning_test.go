@@ -45,6 +45,11 @@ func Test_Problem131(t *testing.T) {
 			para131{"abbab"},
 			ans131{[][]string{{"a", "b", "b", "a", "b"}, {"a", "b", "bab"}, {"a", "bb", "a", "b"}, {"abba", "b"}}},
 		},
+
+		{
+			para131{""},
+			ans131{[][]string{}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 131------------------------\n")
@@ -52,6 +57,7 @@ func Test_Problem131(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans131, q.para131
 		fmt.Printf("【input】:%v       【output】:%v\n", p, partition131(p.s))
+		partition131_1(p.s)
 	}
 	fmt.Printf("\n\n\n")
 }

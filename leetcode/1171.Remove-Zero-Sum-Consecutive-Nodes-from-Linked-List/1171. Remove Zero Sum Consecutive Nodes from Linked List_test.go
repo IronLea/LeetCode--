@@ -47,6 +47,11 @@ func Test_Problem1171(t *testing.T) {
 			para1171{[]int{1, -1}},
 			ans1171{[]int{}},
 		},
+
+		{
+			para1171{[]int{}},
+			ans1171{[]int{}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 1171------------------------\n")
@@ -54,6 +59,7 @@ func Test_Problem1171(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans1171, q.para1171
 		fmt.Printf("【input】:%v       【output】:%v\n", p, structures.List2Ints(removeZeroSumSublists(structures.Ints2List(p.one))))
+		removeZeroSumSublists1(structures.Ints2List(p.one))
 	}
 	fmt.Printf("\n\n\n")
 }

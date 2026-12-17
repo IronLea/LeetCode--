@@ -50,6 +50,11 @@ func Test_Problem784(t *testing.T) {
 			para784{"12345"},
 			ans784{[]string{"12345"}},
 		},
+
+		{
+			para784{""},
+			ans784{[]string{}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 784------------------------\n")
@@ -57,6 +62,7 @@ func Test_Problem784(t *testing.T) {
 	for _, q := range qs {
 		_, p := q.ans784, q.para784
 		fmt.Printf("【input】:%v       【output】:%v\n", p, letterCasePermutation1(p.one))
+		letterCasePermutation(p.one)
 	}
 	fmt.Printf("\n\n\n")
 }

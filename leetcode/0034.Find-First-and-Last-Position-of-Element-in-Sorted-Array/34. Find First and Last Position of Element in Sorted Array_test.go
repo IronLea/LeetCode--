@@ -36,12 +36,29 @@ func Test_Problem34(t *testing.T) {
 			para34{[]int{5, 7, 7, 8, 8, 10}, 6},
 			ans34{[]int{-1, -1}},
 		},
+
+		{
+			para34{[]int{8, 8, 8}, 8},
+			ans34{[]int{0, 2}},
+		},
+
+		{
+			para34{[]int{5, 7, 7, 8, 8, 10}, 12},
+			ans34{[]int{-1, -1}},
+		},
+
+		{
+			para34{[]int{5, 7, 7, 8, 8, 10}, 1},
+			ans34{[]int{-1, -1}},
+		},
 	}
 
 	fmt.Printf("------------------------Leetcode Problem 34------------------------\n")
 	for _, q := range qs {
 		_, p := q.ans34, q.para34
 		fmt.Printf("【input】:%v       【output】:%v\n", p, searchRange(p.nums, p.target))
+		searchFirstGreaterElement(p.nums, p.target)
+		searchLastLessElement(p.nums, p.target)
 	}
 	fmt.Printf("\n\n\n")
 }
